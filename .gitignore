@@ -1,0 +1,15 @@
+
+# Database credentials
+db.properties
+
+# Compiled Java files
+*.class
+bin/
+
+# Eclipse generated files
+.settings/
+.classpath
+.project
+
+# Temporary files
+*.log
